@@ -1,5 +1,12 @@
 # Development record
 
+## 2026-12-05 — Retrospective publication review
+
+- Published the owner's account of skipping the established independent review step.
+- Corrected an overstatement about when and by whom the Victus download route changed.
+- Tightened the documentation workflow so review applies to the exact draft and completion waits for review and publication verification.
+- Added the retrospective findings alongside the revised development results.
+
 ## 2026-12-05 — Development history and operating workflow update
 
 - Added a chronological account of the computer upgrades, Windows/Omarchy setup, local AI work, model evaluations, networking lessons, and Operational Simplicity and Compute Efficiency.

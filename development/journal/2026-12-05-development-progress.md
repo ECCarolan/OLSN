@@ -47,7 +47,7 @@ The asterisk on LFM's tool result means its single read succeeded after one inco
 
 ## Two computers, one network plan
 
-The machines were connected so that they could use a private wired link for file transfers while keeping their own wireless Internet access. During a model-download experiment, Victus was assigned a download but its Internet traffic initially went through ABS. That meant the work was not truly split across independent subscriptions. The routing was later checked and corrected; partial download data was kept and used when the job moved. Throughput samples were not comparable enough to prove a percentage gain or time saved.
+The machines were connected so that they could use a private wired link for file transfers while keeping their own wireless Internet access. During a model-download experiment, Victus was assigned a download but its Internet traffic initially went through ABS. That meant the work was not truly split across independent subscriptions. Later route checks found each computer using its own wireless connection; the production records do not establish exactly when or by whom Victus's route changed. Partial download data was kept and used when the job moved. Throughput samples were not comparable enough to prove a percentage gain or time saved.
 
 A separate ABS access-point change produced a stronger observed signal. It did not produce a fair before-and-after throughput measurement. That became the first WACO lesson: measure the outcome that matters, and don't turn signal bars into a speed claim.
 
