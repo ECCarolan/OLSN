@@ -1,5 +1,11 @@
 # Development record
 
+## 2026-12-06 — WORMedia Linux knowledge collection
+
+- Added the verified naming history from the internal records and clarified WORMedia's original media purpose and its new role in collecting reusable Linux knowledge.
+- Added four beginner-focused references on Linux audio routing, Strawberry and EasyEffects, Firefox DRM/Widevine playback, and Omarchy idle inhibition.
+- Kept host paths, account data, network details, and private operational configuration out of the public repository. The Omarchy inhibition issue remains documented as unresolved.
+
 ## 2026-12-05 — Direct routine publication workflow
 
 - Updated the public workflow under the GOD EMPEROR's standing directive: ACA publishes routine development notes directly; Ahab reviews afterward and commits corrections when needed.

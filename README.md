@@ -43,6 +43,7 @@ The project explores shared reference architecture for AI agents, adaptive wirel
 - [Inaugural test transmission](development/2026-12-05-test.md) — the original first entry, kept intact.
 - [Architecture](docs/architecture/overview.md) — project concepts and their current status.
 - [Local AI research](docs/research/local-ai/README.md) — methods and reviewed, generalized findings.
+- [WORMedia](WORMedia/README.md) — the history and reusable Linux knowledge growing from our media repository.
 - [Reusable software](software/README.md) — a place for code intended to help other beginners.
 - [Contributing](CONTRIBUTING.md) and [security and privacy](SECURITY.md).
 
