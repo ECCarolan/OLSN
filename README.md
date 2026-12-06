@@ -58,4 +58,4 @@ All three are development-stage concepts. The repository documents our experienc
 
 This repository is licensed under [CC0 1.0 Universal](LICENSE). It is a curated development record, not a mirror of the private operational documentation. Machine-specific security details, credentials, private transcripts, and production Git history do not belong here. See [SECURITY.md](SECURITY.md) before proposing material drawn from real systems.
 
-The repository is public by the owner's authorization. Public release does not mean every experiment or operational record is suitable for publication. The owner retains final publication authority.
+The repository is public by the owner's authorization. ACA may publish routine development updates directly under the current standing directive. Ahab reviews published changes and commits corrections when needed. This does not make private operational records suitable for publication; the security boundary still applies.

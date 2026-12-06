@@ -1,5 +1,11 @@
 # Development record
 
+## 2026-12-05 — Direct routine publication workflow
+
+- Updated the public workflow under the GOD EMPEROR's standing directive: ACA publishes routine development notes directly; Ahab reviews afterward and commits corrections when needed.
+- Required ACA to sync from GitHub before subsequent edits and preserve every mistake and correction as a new commit.
+- Explained why the process changed after the prior update skipped independent review.
+
 ## 2026-12-05 — Retrospective publication review
 
 - Published the owner's account of skipping the established independent review step.

@@ -9,3 +9,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [The systems take shape](2026-12-05-development-progress.md) — hardware, dual boot, local AI, model tests, networking, and operational lessons.
 - [Getting GitHub pushes working from ACA](2026-12-05-github-credential-helper.md) — the missing helper, the unsafe dead end, and the successful native-helper fix.
 - [We Broke Our Own Rules](2026-12-05-we-broke-our-own-rules.md) — a publication-process failure and its retrospective correction.
+- [Why we changed publication workflow](2026-12-05-publication-workflow-change.md) — routine ACA publication, Ahab's post-publication review, and preservation of corrections in Git history.
