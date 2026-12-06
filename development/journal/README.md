@@ -4,5 +4,7 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 
 ## Entries
 
-- [From two computers to a public development project](2026-12-05-journey-so-far.md) — the early project, the lessons that shaped its concepts, and today's GitHub setup.
 - [First test transmission](../2026-12-05-test.md) — the original inaugural note.
+- [From two computers to a public development project](2026-12-05-journey-so-far.md) — the early project and the lessons that shaped its concepts.
+- [The systems take shape](2026-12-05-development-progress.md) — hardware, dual boot, local AI, model tests, networking, and operational lessons.
+- [Getting GitHub pushes working from ACA](2026-12-05-github-credential-helper.md) — the missing helper, the unsafe dead end, and the successful native-helper fix.

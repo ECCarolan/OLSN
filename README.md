@@ -39,6 +39,7 @@ The project explores shared reference architecture for AI agents, adaptive wirel
 ## Project map
 
 - [Development journal](development/journal/README.md) — chronological notes from the first experiments onward.
+- [How we document development](docs/development-workflow.md) — the operating routine for keeping this public learning record current.
 - [Inaugural test transmission](development/2026-12-05-test.md) — the original first entry, kept intact.
 - [Architecture](docs/architecture/overview.md) — project concepts and their current status.
 - [Local AI research](docs/research/local-ai/README.md) — methods and reviewed, generalized findings.
