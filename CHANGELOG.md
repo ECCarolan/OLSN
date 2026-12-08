@@ -1,5 +1,13 @@
 # Development record
 
+## 2026-12-08 — Magnitude acquired for research, installation deferred
+
+- Identified the latest official Linux Arch package and confirmed its published checksum after a Wi-Fi-routed download.
+- Checked the pinned dependency versions instead of relying only on the project's own advisory page; known issues in runtime components mean installation is deferred.
+- Found existing Ollama models in supported model families, so no additional model files were needed for the acquisition step.
+- Kept Ollama as the working baseline and KTransformers as a separate research path. Magnitude remains uninstalled and untested.
+- Omitted machine-specific paths, addresses, and private operating details.
+
 ## 2026-12-08 — Two paths for local inference optimization
 
 - Added Magnitude as the primary research path for tiered GPU VRAM, system RAM, and NVMe use, and KTransformers as a separate secondary path for heterogeneous CPU/GPU inference and specialized CPU computation.
