@@ -27,3 +27,5 @@ We recovered the connection. We did not solve the root cause, and we did not yet
 After another reboot, the temporary wireless setting was gone. ABS again joined the access point associated with severe packet loss. Seven of eight probes to a public address were lost. The owner reapplied the temporary restriction. HTTPS worked again, and a follow-up probe returned all twelve replies. A later, shorter check still lost one of five replies, so recovery did not establish a consistently loss-free connection.
 
 We prepared the commands to save the restriction across reboots and to reverse it if the selected access point becomes unavailable. At verification, the network manager still marked the profile as unsaved, so we cannot count persistent recovery as complete. The private Ethernet link remained usable throughout.
+
+The owner subsequently saved the setting. NetworkManager confirmed it was saved and automatic connection was enabled. HTTPS returned successfully in under a second, all eight public-address probes received replies, and private Ethernet stayed available. We kept the reversal procedure and did not reboot solely to test the saved setting.
