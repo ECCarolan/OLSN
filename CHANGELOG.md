@@ -1,5 +1,14 @@
 # Development record
 
+## 2026-12-07 — The Night Victus Rescued ABS
+
+- Recorded the owner's more-than-one-hour recovery from severe ABS wireless packet loss, including the failed reboot and first access-point switch.
+- Explained how Victus's independent Internet and the private link let VCA diagnose ABS and send commands for the owner to execute with local administrator authorization.
+- Preserved the measured signal and packet-loss improvement while stating that the underlying cause remains unknown.
+- Added the WACO limitation this incident exposed: periodic checks do not guarantee automatic best-access-point selection or recovery.
+- Connected the experience to the need for a dependable offline administrative agent while retaining human control of privileged actions.
+- Omitted private network identifiers, addresses, and machine security settings.
+
 ## 2026-12-06 — WORMedia Linux knowledge collection
 
 - Added the verified naming history from the internal records and clarified WORMedia's original media purpose and its new role in collecting reusable Linux knowledge.
