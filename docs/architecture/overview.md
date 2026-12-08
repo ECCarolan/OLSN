@@ -12,8 +12,14 @@ OLSN is a small, evolving project about coordinating people, AI collaborators, c
 
 Our existing Ollama setup remains the operational baseline. We are exploring two separate ways to make larger local language models practical on hardware with much more system memory than GPU memory. These are research directions, not installed products or finished solutions.
 
-1. **Magnitude — primary research priority:** [magnitude.dev/magnitude](https://github.com/magnitudedev/magnitude). We want to investigate tiered use of GPU VRAM, system RAM, and NVMe storage. Ahab's preliminary credibility and community review found the project suitable for continued research. That is an initial screen, not a security audit or installation approval. Before implementation, we still need to select a version and check reported dependency vulnerabilities against that version.
+1. **Magnitude — primary research priority:** [magnitude.dev/magnitude](https://github.com/magnitudedev/magnitude). We want to investigate tiered use of GPU VRAM, system RAM, and NVMe storage. Ahab's preliminary credibility and community review found the project suitable for continued research. That is an initial screen, not a security audit or installation approval. A release-specific dependency vulnerability check is required before implementation.
 2. **KTransformers — secondary research priority:** [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers). This is a distinct path to investigate: heterogeneous CPU/GPU inference and specialized CPU computation that can make effective use of system RAM.
+
+### First Magnitude acquisition review — 2026-12-08
+
+The official Linux release was available as a native Arch package. We acquired the package for research and checked its published digest; it remains uninstalled. The hardware requirements look compatible with the Linux NVIDIA system we are evaluating, and we found existing local models from families Magnitude lists as supported, so no model checkpoint download was needed for this first step.
+
+The project repository has no published security advisories, but a version-matched dependency check found known issues in pinned runtime components, including Electron and an HTTP library. That distinction mattered: a clean project-level advisory page did not mean every dependency was clear. We recorded installation as deferred until those dependency findings receive an acceptable resolution. Ollama remains the working baseline, and the separate KTransformers research path remains open.
 
 Both paths remain open and independently identifiable. We have not installed or run either one, and neither has been ruled out. The point of the work is to learn what can make use of existing memory capacity without replacing the working Ollama baseline prematurely.
 
