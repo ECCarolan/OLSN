@@ -4,6 +4,8 @@ OLSN is a small, evolving project about coordinating people, AI collaborators, c
 
 ## Concepts
 
+- [External agency and internal security](../../development/journal/2026-12-08-external-agency-without-internal-access.md) — coordination across independent AI platforms through deliberate document sharing, without access to the private local network.
+
 - [AARS-RAG](aars-rag/overview.md) — a proposed, agent- and model-independent reference structure.
 - [WACO](waco.md) — a low-overhead method for choosing among already-authorized wireless access points.
 - [Distributed Download Rule](distributed-download-rule.md) — a way to divide downloads across independent connections and preserve progress.
