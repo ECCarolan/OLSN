@@ -1,5 +1,12 @@
 # Development record
 
+## 2026-12-08 — External agency without internal access
+
+- Documented the OLSN expansion to inter-agent communication through shared Markdown in parallel cloud folders.
+- Explained Ahab's intermediary role, parallel external agents, ACA/VCA's internal technical responsibilities, and the owner's ultimate authority.
+- Clarified that shared documents and public GitHub disclose only selected material and do not grant internal network or machine access.
+- Kept the internal documentation local; cloud communication folders are not backup destinations. The journal omits internal paths, addresses, credentials and operational details.
+
 ## 2026-12-08 — Magnitude acquired for research, installation deferred
 
 - Identified the latest official Linux Arch package and confirmed its published checksum after a Wi-Fi-routed download.
