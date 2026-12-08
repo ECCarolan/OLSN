@@ -1,5 +1,12 @@
 # Development record
 
+## 2026-12-08 — Two paths for local inference optimization
+
+- Added Magnitude as the primary research path for tiered GPU VRAM, system RAM, and NVMe use, and KTransformers as a separate secondary path for heterogeneous CPU/GPU inference and specialized CPU computation.
+- Recorded that Ahab's preliminary credibility and community scrutiny supports continued Magnitude research, while version-specific dependency vulnerability checks remain necessary before implementation.
+- Kept Ollama as the current working baseline. Neither candidate was installed or run; both research paths remain open.
+- Kept the discussion general and omitted private host configuration and operational records.
+
 ## 2026-12-07 — The Night Victus Rescued ABS
 
 - Recorded the owner's more-than-one-hour recovery from severe ABS wireless packet loss, including the failed reboot and first access-point switch.
