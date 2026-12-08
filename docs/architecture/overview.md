@@ -8,6 +8,15 @@ OLSN is a small, evolving project about coordinating people, AI collaborators, c
 - [WACO](waco.md) — a low-overhead method for choosing among already-authorized wireless access points.
 - [Distributed Download Rule](distributed-download-rule.md) — a way to divide downloads across independent connections and preserve progress.
 
+## Inference Optimization Research
+
+Our existing Ollama setup remains the operational baseline. We are exploring two separate ways to make larger local language models practical on hardware with much more system memory than GPU memory. These are research directions, not installed products or finished solutions.
+
+1. **Magnitude — primary research priority:** [magnitude.dev/magnitude](https://github.com/magnitudedev/magnitude). We want to investigate tiered use of GPU VRAM, system RAM, and NVMe storage. Ahab's preliminary credibility and community review found the project suitable for continued research. That is an initial screen, not a security audit or installation approval. Before implementation, we still need to select a version and check reported dependency vulnerabilities against that version.
+2. **KTransformers — secondary research priority:** [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers). This is a distinct path to investigate: heterogeneous CPU/GPU inference and specialized CPU computation that can make effective use of system RAM.
+
+Both paths remain open and independently identifiable. We have not installed or run either one, and neither has been ruled out. The point of the work is to learn what can make use of existing memory capacity without replacing the working Ollama baseline prematurely.
+
 ## Current status
 
 These concepts are documented and being explored. This repository does not contain the private production configuration, and it does not provide a ready-to-install implementation. We will update status as experiments provide evidence. A successful test on ABS or Victus is evidence about that setup, not proof that the same result will work everywhere.
