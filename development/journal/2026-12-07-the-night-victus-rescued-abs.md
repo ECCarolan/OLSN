@@ -21,3 +21,9 @@ WACO asks us to compare wireless access points using signal, negotiated rates, e
 The experience also gave us a concrete reason to keep working toward a dependable offline AI administrative agent. When the cloud-backed ACA lost its connection, local capability on ABS might have helped diagnose the failure without switching computers. But an offline agent still needs clear, human-controlled administrator authorization. Local intelligence should improve resilience without silently taking authority away from the owner.
 
 We recovered the connection. We did not solve the root cause, and we did not yet make this kind of failure automatic to diagnose or repair. That is an honest result for a project built by beginners: one useful recovery, several lessons, and more work ahead.
+
+### Later that evening
+
+After another reboot, the temporary wireless setting was gone. ABS again joined the access point associated with severe packet loss. Seven of eight probes to a public address were lost. The owner reapplied the temporary restriction. HTTPS worked again, and a follow-up probe returned all twelve replies. A later, shorter check still lost one of five replies, so recovery did not establish a consistently loss-free connection.
+
+We prepared the commands to save the restriction across reboots and to reverse it if the selected access point becomes unavailable. At verification, the network manager still marked the profile as unsaved, so we cannot count persistent recovery as complete. The private Ethernet link remained usable throughout.
