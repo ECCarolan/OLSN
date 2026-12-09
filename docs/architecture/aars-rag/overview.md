@@ -6,7 +6,7 @@ The name changed during development. We first expanded AARS as “Agent-Agnostic
 
 ## The idea
 
-Organize references into six kinds of records, keep one canonical copy of each fact, and use indexes to point readers to it. The six proposed record sets are the GOD EMPEROR Transcript, Marshall Command, Major AARS, Lieutenant Agent, Troop Soldier, and Tank Support. They group owner decisions, strategic coordination, knowledge and routine operations, specialized investigations, assigned duties, and machine support. The names describe the evolving information architecture; they do not appoint agents or machines to roles.
+Organize references into six kinds of records, keep one canonical copy of each fact, and use indexes to point readers to it. The six proposed record sets are the GOD EMPEROR Transcript, Marshal Command, Major AARS, Lieutenant Agent, Troop Soldier, and Tank Support. They group owner decisions, strategic coordination, knowledge and routine operations, specialized investigations, assigned duties, and machine support. The names describe the evolving information architecture; they do not appoint agents or machines to roles.
 
 The design emphasizes offline access, incremental updates, source attribution, separation of knowledge from authorization, and keeping detailed machine facts in their appropriate private records. Knowledge access does not grant authority to act.
 
