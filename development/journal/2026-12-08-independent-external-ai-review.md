@@ -14,15 +14,17 @@ The collaboration worked because access and communication were separate. CLAU co
 
 ## What is resolved, and what still needs attention
 
-The exposed identity metadata was removed from the active public history. The revised policy is published, the local publication check has passed its tests, and routine publication has been authorized again. Old clones or retained copies may still contain the earlier history; a GitHub history rewrite cannot recall copies already made elsewhere.
+The exposed identity metadata was removed from the active public history. The revised policy is published, the local publication check has passed its tests, and routine publication has been authorized again. Old clones or retained copies may still contain the earlier history; a GitHub history rewrite cannot recall copies already made elsewhere. AHAB confirmed that the earlier history remained retrievable by its previous identifier at the time of verification.
 
-CLAU also raised separate accuracy and editorial questions. They were not part of the metadata repair, and several remain open in the current repository:
+CLAU also raised separate accuracy and editorial questions. They were not part of the metadata repair, and several remained open at the time of the security remediation:
 
 - An older account of the download-routing change still states more certainty than the records support.
 - The Magnitude research page needs clearer sourcing and a more accurate displayed link; related changelog milestones still lack a journal entry.
 - The README's collaborator list and a description of an external collaborator's role need to be aligned with the later communication material.
 - The Firefox note's reported fix-version range needs confirmation against the cited upstream record.
 
-The journal index is now arranged chronologically. A suggested spelling change to “Marshall Command” was not adopted because that is the project's owner-approved designation. These remaining edits are ordinary editorial work; they do not undo the completed security remediation.
+The journal index is now arranged chronologically. A suggested spelling change to “Marshall Command” was not adopted because that is the project's owner-approved designation. These edits are ordinary editorial work; they do not undo the completed security remediation.
+
+**December 8 editorial follow-up:** AHAB corrected the public routing account, collaborator descriptions, architecture ordering and Firefox fix-version note, clarified the upstream Magnitude evidence, and added the [inference research journal](2026-12-08-local-inference-research.md). The owner-approved designation remains unchanged. The shared biography correction and independent external follow-up are separate from this public update.
 
 This was a useful reminder that an external AI can help us examine our work without being given access to the machines that run it. It also reminded us that a security fix and a factual correction are different jobs, and we should say clearly which one we have actually completed.

@@ -1,5 +1,12 @@
 # Development record
 
+## 2026-12-08 — External review editorial follow-up
+
+- Corrected the download-routing account, collaborator descriptions, architecture ordering and Firefox fix-version information.
+- Added upstream Magnitude sourcing and a [journal entry](development/journal/2026-12-08-local-inference-research.md) covering the two inference research milestones; no installation or performance claim was added.
+- Generalized credential-handling details in the current journal under the revised security policy. Earlier historical copies are not rewritten by this correction.
+- Preserved the owner-approved Marshall Command designation.
+
 ## 2026-12-08 — Independent external AI review and publication security
 
 - Recorded CLAU's independent review through the shared external document channel, AHAB's verification, the owner-authorized metadata redaction, and ACA's tested local publication check.
@@ -34,7 +41,7 @@
 
 ## 2026-12-08 — Two paths for local inference optimization
 
-- Added Magnitude as the primary research path for tiered GPU VRAM, system RAM, and NVMe use, and KTransformers as a separate secondary path for heterogeneous CPU/GPU inference and specialized CPU computation.
+- Added Magnitude as the primary research path, based on its [upstream GPU, RAM and SSD model-placement description](https://github.com/magnitudedev/magnitude), with effective NVMe use on our hardware remaining a research question. KTransformers is a separate secondary path for heterogeneous CPU/GPU inference and specialized CPU computation.
 - Recorded that Ahab's preliminary credibility and community scrutiny supports continued Magnitude research, while version-specific dependency vulnerability checks remain necessary before implementation.
 - Kept Ollama as the current working baseline. Neither candidate was installed or run; both research paths remain open.
 - Kept the discussion general and omitted private host configuration and operational records.
@@ -71,7 +78,7 @@
 
 - Added a chronological account of the computer upgrades, Windows/Omarchy setup, local AI work, model evaluations, networking lessons, and Operational Simplicity and Compute Efficiency.
 - Expanded AARS-RAG, WACO, and the Distributed Download Rule with current names, organization, development status, and limits of the experiments.
-- Documented GitHub's missing credential-helper configuration and its resolution using the existing native Secret Service helper.
+- Documented GitHub's missing credential-helper configuration and its resolution using an existing native helper.
 - Established the routine for turning meaningful operational work into reviewed, owner-approved public journal entries.
 
 ## 2026-12-05 — Initial public release

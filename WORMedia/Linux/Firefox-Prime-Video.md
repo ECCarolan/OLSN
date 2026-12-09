@@ -8,7 +8,7 @@ On Firefox 158, Prime Video first displayed a message that DRM playback needed t
 
 After the browser's **Play DRM-controlled content** setting was enabled and Widevine 4.10.3112.0 was present, a previously available Prime Video title rendered video frames. No EME or Widevine playback error appeared. A short test did not reproduce a reported Firefox 158 Prime Video regression; playback worked after DRM was available. This is one tested browser and title, not a guarantee for every account, region or future browser release.
 
-Mozilla documents the [Firefox DRM setting](https://support.mozilla.org/en-US/kb/enable-drm). A reported [Firefox Prime Video regression](https://bugzilla.mozilla.org/show_bug.cgi?id=2080876) was associated with Firefox 158 and later and was fixed in Firefox 160. Because our test succeeded on Firefox 158 after the DRM condition changed, we did not run a system upgrade to address that regression.
+Mozilla documents the [Firefox DRM setting](https://support.mozilla.org/en-US/kb/enable-drm). A reported [Firefox Prime Video regression](https://bugzilla.mozilla.org/show_bug.cgi?id=2080876) was associated with Firefox 158 and later and has fixes verified by Mozilla for Firefox 159 and 160; Firefox 158 is marked wontfix. Because our test succeeded on Firefox 158 after the DRM condition changed, we did not run a system upgrade to address that regression.
 
 ## A useful troubleshooting order
 

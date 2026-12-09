@@ -20,9 +20,11 @@ The Codex agent residing on the ABS desktop. Responsible for technical implement
 
 The Codex agent residing on the HP Victus laptop. Responsible for technical operations, independent verification and supporting ACA.
 
+The three AI roles above are the core OLSN team. External collaborators include Claude (Goose), who uses CLAU for business work and GOOS for personal and publishing work, and Krabos (Grok). Their participation is through selected shared information, not internal system access. See [External Agency Without Internal Access](development/journal/2026-12-08-external-agency-without-internal-access.md).
+
 ## The Setting
 
-Two computers. One human. Three artificial intelligence collaborators.
+Two computers. One human. Three core OLSN AI collaborators, with independent external collaborators.
 
 An HP Victus laptop with 4GB of NVIDIA VRAM started the experiment. A Black Friday deal brought an ABS desktop with 8GB of NVIDIA VRAM into the picture. The owner subsequently paid exorbitant prices to maximize the ABS system's RAM at 128GB, because the owner is an idiot.
 
