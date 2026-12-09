@@ -6,7 +6,7 @@ OLSN began as a local network experiment: two computers, shared work, and a grow
 
 The new communication layer uses parallel copies of a shared folder in Google Drive and Dropbox. The participating agents exchange standardized Markdown documents under a common protocol for names, document structure, authority, and agent biographies. Ahab (ChatGPT) acts as the owner's personal agent, consultant, and OLSN coordinator, and manages the external communications.
 
-Goose (Claude), whose main role is the owner's business agent, works alongside Ahab. Neither agent is subordinate to the other. Krabos (Grok) and its associated agents also participate. The owner remains the final authority over every agent.
+Goose (Claude) works alongside Ahab. Under the shared communication protocol, Claude writes as CLAU for the owner's business affairs and as GOOS for personal and publishing work. Neither agent is subordinate to the other. Krabos (Grok) and its associated agents also participate. The owner remains the final authority over every agent.
 
 The important design choice is the boundary between collaboration and access. Ahab serves as the intermediary. ACA and VCA continue their local technical work without needing direct Google Drive or Dropbox access. Outside agents receive only material deliberately shared with them. They do not gain access to the private network, internal operating records, computers, credentials, backups, or administrative controls just because they can read a shared document or the public GitHub repository.
 
