@@ -1,5 +1,13 @@
 # Development record
 
+## 2026-12-08 — Independent external AI review and publication security
+
+- Recorded CLAU's independent review through the shared external document channel, AHAB's verification, the owner-authorized metadata redaction, and ACA's tested local publication check.
+- Explained how an outside AI contributed without access to private OLSN systems.
+- Confirmed the owner authorized routine publication to resume after the security policy and control were in place.
+- Separated the completed metadata remediation from editorial and factual findings that remain open; placed the journal index in chronological order.
+- Omitted exposed identifiers, private communications, and internal security configuration.
+
 ## 2026-12-08 — Google Drive exchange moved to the Codex plugin
 
 - Candidly recorded the failed browser-automation attempts and the unnecessary time and compute they consumed.

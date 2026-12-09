@@ -4,9 +4,6 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 
 ## Entries
 
-- [The Browser Was the Wrong Tool](2026-12-08-google-drive-plugin-exchange.md) — failed browser-driven retrieval, the successful Codex plugin exchange, and the next recovery problem.
-- [External Agency Without Internal Access](2026-12-08-external-agency-without-internal-access.md) — inter-agent communication through shared documents while keeping the private local network closed.
-
 - [First test transmission](../2026-12-05-test.md) — the original inaugural note.
 - [From two computers to a public development project](2026-12-05-journey-so-far.md) — the early project and the lessons that shaped its concepts.
 - [The systems take shape](2026-12-05-development-progress.md) — hardware, dual boot, local AI, model tests, networking, and operational lessons.
@@ -14,3 +11,6 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [We Broke Our Own Rules](2026-12-05-we-broke-our-own-rules.md) — a publication-process failure and its retrospective correction.
 - [Why we changed publication workflow](2026-12-05-publication-workflow-change.md) — routine ACA publication, Ahab's post-publication review, and preservation of corrections in Git history.
 - [The Night Victus Rescued ABS](2026-12-07-the-night-victus-rescued-abs.md) — a wireless failure, a cross-machine recovery, and the limits of automatic roaming and cloud-dependent support.
+- [External Agency Without Internal Access](2026-12-08-external-agency-without-internal-access.md) — inter-agent communication through shared documents while keeping the private local network closed.
+- [The Browser Was the Wrong Tool](2026-12-08-google-drive-plugin-exchange.md) — failed browser-driven retrieval, the successful Codex plugin exchange, and the next recovery problem.
+- [An Outside Review Changed Our Security Process](2026-12-08-independent-external-ai-review.md) — an independent review, targeted metadata redaction, the new publication check, and the remaining editorial work.
