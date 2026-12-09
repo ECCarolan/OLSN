@@ -4,6 +4,7 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 
 ## Entries
 
+- [The Browser Was the Wrong Tool](2026-12-08-google-drive-plugin-exchange.md) — failed browser-driven retrieval, the successful Codex plugin exchange, and the next recovery problem.
 - [External Agency Without Internal Access](2026-12-08-external-agency-without-internal-access.md) — inter-agent communication through shared documents while keeping the private local network closed.
 
 - [First test transmission](../2026-12-05-test.md) — the original inaugural note.

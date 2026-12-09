@@ -1,5 +1,14 @@
 # Development record
 
+## 2026-12-08 — Google Drive exchange moved to the Codex plugin
+
+- Candidly recorded the failed browser-automation attempts and the unnecessary time and compute they consumed.
+- Documented how ACA adopted the official Google Drive plugin already working on VCA and verified access to the designated private repository.
+- Recorded the repository's role as AHAB's official home for five master documents, with synchronized local reference copies.
+- Verified retrieval of Revision 3, a non-sensitive outbound report, synchronization between both machines, and local backups.
+- Kept encrypted off-site recovery on the future agenda; no recovery system was implemented.
+- Omitted private documents, account and folder identifiers, credentials, and internal configuration details.
+
 ## 2026-12-08 — External agency without internal access
 
 - Documented the OLSN expansion to inter-agent communication through shared Markdown in parallel cloud folders.
