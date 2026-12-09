@@ -1,11 +1,15 @@
 # Development record
 
+## 2026-12-09 — Marshal Command terminology correction
+
+- On the owner's authorization, corrected the AARS-RAG record-set name to Marshal Command, the conventional spelling of the rank. This supersedes the December 8 decision to retain the earlier spelling; the role and architecture are unchanged.
+
 ## 2026-12-08 — External review editorial follow-up
 
 - Corrected the download-routing account, collaborator descriptions, architecture ordering and Firefox fix-version information.
 - Added upstream Magnitude sourcing and a [journal entry](development/journal/2026-12-08-local-inference-research.md) covering the two inference research milestones; no installation or performance claim was added.
 - Generalized credential-handling details in the current journal under the revised security policy. Earlier historical copies are not rewritten by this correction.
-- Preserved the owner-approved Marshall Command designation.
+- Preserved the then-owner-approved spelling, Marshall Command (superseded by the December 9 correction to Marshal Command).
 
 ## 2026-12-08 — Independent external AI review and publication security
 
