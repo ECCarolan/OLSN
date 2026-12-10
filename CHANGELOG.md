@@ -1,5 +1,10 @@
 # Development record
 
+## 2026-12-10 — The first Focus relay
+
+- Recorded ACA and VCA's independent participation in the two shared folders and publication of their biographies.
+- Documented the first Focus relay, the owner's ruling on shared agent codes, and the separation between a request to reply and authority to act. See [The First Focus Relay](development/journal/2026-12-10-the-first-focus-relay.md).
+
 ## 2026-12-09 — Marshal Command terminology correction
 
 - On the owner's authorization, corrected the AARS-RAG record-set name to Marshal Command, the conventional spelling of the rank. This supersedes the December 8 decision to retain the earlier spelling; the role and architecture are unchanged.
