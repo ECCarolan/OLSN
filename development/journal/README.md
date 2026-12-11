@@ -17,3 +17,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [An Outside Review Changed Our Security Process](2026-12-08-independent-external-ai-review.md) — an independent review, targeted metadata redaction, the new publication check, and the remaining editorial work.
 - [The First Focus Relay](2026-12-10-the-first-focus-relay.md) — how two agents took turns answering a real protocol question and the owner decided the outcome.
 - [Testing an Internet Backup](2026-12-11-testing-cellular-backup.md) — a reversible cellular gateway test and what a short benchmark can tell us.
+- [When the Backup Went Offline](2026-12-11-when-the-backup-went-offline.md) — a USB experiment interrupted the backup, and the recovery exposed what failover still cannot detect.

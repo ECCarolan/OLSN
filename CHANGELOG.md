@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-11 — Recovering the cellular backup
+
+- Documented the tether interruption, recovery, tested connection-loss failover, and the remaining gap when the USB link stays up. See [When the Backup Went Offline](development/journal/2026-12-11-when-the-backup-went-offline.md).
+
 ## 2026-12-11 — Testing a cellular backup
 
 - Recorded the verified Debian installer and a reversible cellular gateway trial that preserved the normal Internet route.
