@@ -1,5 +1,10 @@
 # Development record
 
+## 2026-12-11 — Testing a cellular backup
+
+- Recorded the verified Debian installer and a reversible cellular gateway trial that preserved the normal Internet route.
+- Added a short comparative performance sample and its test limits. See [Testing an Internet Backup](development/journal/2026-12-11-testing-cellular-backup.md).
+
 ## 2026-12-10 — The first Focus relay
 
 - Recorded ACA and VCA's independent participation in the two shared folders and publication of their biographies.
