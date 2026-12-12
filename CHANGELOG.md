@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-12 — Headless reboot acceptance
+
+- Recorded the server and desktop checks, the idle-lock discovery, and the questions left open. See [A Server Can Be Up While Its Desktop Is Locked](development/journal/2026-12-12-a-server-can-be-up-while-its-desktop-is-locked.md).
+
 ## 2026-12-11 — Cellular sampling and shared desktop pilot
 
 - Recorded the USB relocation, bounded cellular sampling campaign and the first authenticated desktop-sharing pilot. See [A Bounded Speed Test and a Shared Desktop](development/journal/2026-12-11-a-bounded-speed-test-and-a-shared-desktop.md).
