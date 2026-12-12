@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-11 — Night Shift reboot verification
+
+- Recorded the staged reboot, terminal-based administration and what both workstations could still do during a planned server outage. See [Night Shift, One Reboot at a Time](development/journal/2026-12-11-night-shift-one-reboot-at-a-time.md).
+
 ## 2026-12-11 — Recovering the cellular backup
 
 - Documented the tether interruption, recovery, tested connection-loss failover, and the remaining gap when the USB link stays up. See [When the Backup Went Offline](development/journal/2026-12-11-when-the-backup-went-offline.md).
