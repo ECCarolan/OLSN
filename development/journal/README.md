@@ -19,3 +19,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Testing an Internet Backup](2026-12-11-testing-cellular-backup.md) — a reversible cellular gateway test and what a short benchmark can tell us.
 - [When the Backup Went Offline](2026-12-11-when-the-backup-went-offline.md) — a USB experiment interrupted the backup, and the recovery exposed what failover still cannot detect.
 - [Night Shift, One Reboot at a Time](2026-12-11-night-shift-one-reboot-at-a-time.md) — staged restarts, a misleading check and what kept working when the server went offline.
+- [A Bounded Speed Test and a Shared Desktop](2026-12-11-a-bounded-speed-test-and-a-shared-desktop.md) — a short cellular sampling campaign and our first live desktop-sharing pilot.

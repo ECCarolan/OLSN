@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-11 — Cellular sampling and shared desktop pilot
+
+- Recorded the USB relocation, bounded cellular sampling campaign and the first authenticated desktop-sharing pilot. See [A Bounded Speed Test and a Shared Desktop](development/journal/2026-12-11-a-bounded-speed-test-and-a-shared-desktop.md).
+
 ## 2026-12-11 — Night Shift reboot verification
 
 - Recorded the staged reboot, terminal-based administration and what both workstations could still do during a planned server outage. See [Night Shift, One Reboot at a Time](development/journal/2026-12-11-night-shift-one-reboot-at-a-time.md).
