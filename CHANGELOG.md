@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-12 — Shared cellular comparison
+
+- Recorded what the simultaneous comparisons measured, why several trials were incomplete, and what changed when we tried another tether. See [Three Computers, One Cellular Connection](development/journal/2026-12-12-three-computers-one-cellular-connection.md).
+
 ## 2026-12-12 — Headless reboot acceptance
 
 - Recorded the server and desktop checks, the idle-lock discovery, and the questions left open. See [A Server Can Be Up While Its Desktop Is Locked](development/journal/2026-12-12-a-server-can-be-up-while-its-desktop-is-locked.md).
