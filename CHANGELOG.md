@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-13 — Lab wireless rollout
+
+- Recorded the use of an existing USB adapter and native Linux driver, owner confirmation of cellular Internet and authenticated storage access, and the remaining verification limits. See [Adding Wi-Fi With a Way Back](development/journal/2026-12-13-adding-wifi-with-a-way-back.md).
+
 ## 2026-12-12 — Shared cellular comparison
 
 - Recorded what the simultaneous comparisons measured, why several trials were incomplete, and what changed when we tried another tether. See [Three Computers, One Cellular Connection](development/journal/2026-12-12-three-computers-one-cellular-connection.md).
