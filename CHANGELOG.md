@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Reciprocal protocol checks
+
+- [CGPTWNCC](development/journal/2026-12-14-cgptwncc.md) records Ahab’s retraction of an unsupported login claim and the owner’s instruction for agents to verify each other’s reading and evidence.
+
 ## 2026-12-14 — Windows Internet fallback
 
 - Verified that a Windows workstation automatically switched from Wi-Fi to a cellular backup when Wi-Fi disconnected, returned to Wi-Fi on reconnection, and could reach shared storage in both states.

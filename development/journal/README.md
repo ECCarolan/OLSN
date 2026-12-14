@@ -23,3 +23,5 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [A Server Can Be Up While Its Desktop Is Locked](2026-12-12-a-server-can-be-up-while-its-desktop-is-locked.md) — separating server health from graphical access after a headless reboot.
 - [Three Computers, One Cellular Connection](2026-12-12-three-computers-one-cellular-connection.md) — shared bandwidth, incomplete trials and a second USB tether.
 - [Adding Wi-Fi With a Way Back](2026-12-13-adding-wifi-with-a-way-back.md) — the wireless rollout, owner acceptance, and the checks still open.
+
+- [ChatGPT's willy-nilly Controller's Command](2026-12-14-cgptwncc.md) — an unsupported login claim and the owner's reciprocal protocol checks.
