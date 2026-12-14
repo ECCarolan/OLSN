@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-13 — Live desktop access between workstations
+
+- ABS and Victus can now open each other’s live desktop from WS2 using their existing TigerVNC viewers.
+
 ## 2026-12-13 — Lab wireless rollout
 
 - Recorded the use of an existing USB adapter and native Linux driver, owner confirmation of cellular Internet and authenticated storage access, and the remaining verification limits. See [Adding Wi-Fi With a Way Back](development/journal/2026-12-13-adding-wifi-with-a-way-back.md).
