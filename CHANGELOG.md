@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-13 — Wireless compatibility for an older phone
+
+- Enabled WPA2/WPA3 compatibility and verified that the existing client reconnected and an older phone could reach the Internet after individual approval. Access to shared files remains a separate project.
+
 ## 2026-12-13 — Live desktop access between workstations
 
 - ABS and Victus can now open each other’s live desktop from WS2 using their existing TigerVNC viewers.
