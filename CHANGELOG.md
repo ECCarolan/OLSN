@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Windows Internet fallback
+
+- Verified that a Windows workstation automatically switched from Wi-Fi to a cellular backup when Wi-Fi disconnected, returned to Wi-Fi on reconnection, and could reach shared storage in both states.
+
 ## 2026-12-13 — Wireless compatibility for an older phone
 
 - Enabled WPA2/WPA3 compatibility and verified that the existing client reconnected and an older phone could reach the Internet after individual approval. Access to shared files remains a separate project.
