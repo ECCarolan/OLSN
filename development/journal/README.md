@@ -25,3 +25,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Adding Wi-Fi With a Way Back](2026-12-13-adding-wifi-with-a-way-back.md) — the wireless rollout, owner acceptance, and the checks still open.
 
 - [ChatGPT's willy-nilly Controller's Command](2026-12-14-cgptwncc.md) — an unsupported login claim and the owner's reciprocal protocol checks.
+- [Agentic Bliss - ASI Working as instructed](2026-12-14-agentic-bliss.md) — three machines, one album, and an equalizer the owner could tune by ear.

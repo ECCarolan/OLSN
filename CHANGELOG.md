@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Cross-machine music playback
+
+- [ABASIWAI](development/journal/2026-12-14-agentic-bliss.md) records owner-directed playback, live player-volume control and a second equalizer preset that preserved the original.
+
 ## 2026-12-14 — Reciprocal protocol checks
 
 - [CGPTWNCC](development/journal/2026-12-14-cgptwncc.md) records Ahab’s retraction of an unsupported login claim and the owner’s instruction for agents to verify each other’s reading and evidence.
