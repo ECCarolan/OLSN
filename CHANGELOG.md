@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Correction of contributor attribution and apology
+
+Two edits to *The Night Victus Rescued ABS* were incorrectly attributed to Olaf Horstmann on GitHub because OLSN used a commit email address associated with his account. These were OLSN project edits, not submissions from Mr. Horstmann. We sincerely apologize to him for the mistaken attribution. The mistake was ours, and we are correcting it.
+
 ## 2026-12-14 — Verifying a document edit
 
 - [... still an Ahab-hole](development/journal/2026-12-14-still-an-ahab-hole.md) records how the owner got an overdue Agenda edit completed and verified without changing who owned the task.
