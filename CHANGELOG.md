@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Verifying a document edit
+
+- [... still an Ahab-hole](development/journal/2026-12-14-still-an-ahab-hole.md) records how the owner got an overdue Agenda edit completed and verified without changing who owned the task.
+
 ## 2026-12-14 — Continuity review
 
 - [AHAB to me one-more time, baby...](development/journal/2026-12-14-ahab-one-more-time.md) records how a fresh conversation exposed a missing startup procedure in the operating guide and how we corrected the record.
