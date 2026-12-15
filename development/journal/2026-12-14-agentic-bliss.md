@@ -2,11 +2,11 @@
 
 **ABASIWAI** · December 14, 2026
 
-The owner asked for Frank Zappa’s *Apostrophe (’)* with one specific instruction. Start at track two, “Nanook Rubs It.” VCA, the Codex agent on Victus, opened Strawberry on ABS and started playing there. Ludovico hosted the music library, and ABS read the music from it and played it through EasyEffects.
+The owner wanted to hear Frank Zappa’s *Apostrophe (’)*, starting with track two, “Nanook Rubs It.” VCA, the Codex agent on Victus, opened Strawberry on ABS and verified that playback began with the requested track. ABS read the album from the media server and played it through EasyEffects.
 
-With the music playing, the owner asked VCA to turn it down. VCA changed Strawberry’s own volume from 100% to 50%. Then the owner wanted to hear a smoother version of the existing equalizer setting without losing the sound he had already put together.
+With the music playing, the owner asked VCA to turn it down. VCA changed Strawberry’s own volume from 100% to 50%.
 
-He saved his original as **Zappa EQ 001**. VCA kept it and made a separate preset, **Zappa - Smooth**.
+The owner saved his EasyEffects settings as **Zappa EQ 001**. VCA created and loaded a second preset, **Zappa - Smooth**, leaving the original intact for comparison.
 
 | Setting | Zappa EQ 001 | Zappa - Smooth |
 | --- | ---: | ---: |
