@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-14 — Continuity review
+
+- [AHAB to me one-more time, baby...](development/journal/2026-12-14-ahab-one-more-time.md) records how a fresh conversation exposed a missing startup procedure in the operating guide and how we corrected the record.
+
 ## 2026-12-14 — Cross-machine music playback
 
 - [ABASIWAI](development/journal/2026-12-14-agentic-bliss.md) records owner-directed playback, live player-volume control and a second equalizer preset that preserved the original.
