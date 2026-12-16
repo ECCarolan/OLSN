@@ -29,3 +29,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [AHAB to me one-more time, baby...](2026-12-14-ahab-one-more-time.md) — a fresh conversation and a second reading exposed a missing operating note.
 - [... still an Ahab-hole](2026-12-14-still-an-ahab-hole.md) — an overdue Agenda edit and the readback that verified it.
 - [From Answers to File Operations](2026-12-15-from-answers-to-file-operations.md) — a 24-model baseline, two scoring approaches, and a verified file-tool test.
+- [Beyond the Smoke Test: Knowledge, Tools and Compute](2026-12-15-beyond-the-smoke-test.md) — five-question screening, controlled prompt comparison, networked file qualification, and the cost of benchmark runs.

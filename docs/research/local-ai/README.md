@@ -9,3 +9,5 @@ The first comparisons covered Skizzle, Mistral, Granite, DeepSeek, and several n
 Only reviewed, generalized reports belong here. See the [development journal](../../../development/journal/2026-12-05-development-progress.md) for the first summarized results. Do not copy private paths, credentials, service configuration, raw operational logs, or machine security details into public reports.
 
 - [December 15 local model baseline and file-tool validation](../../../development/journal/2026-12-15-from-answers-to-file-operations.md) covers the 24-model benchmark, the independent scoring review, and the next networked LAB test.
+
+- [Beyond the Smoke Test: Knowledge, Tools and Compute](../../../development/journal/2026-12-15-beyond-the-smoke-test.md) compares the completed 200-question runs, the matched Skizzle and Aurum control, and the networked filesystem qualifications.

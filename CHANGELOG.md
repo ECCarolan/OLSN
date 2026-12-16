@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-15 — Knowledge, tools and compute
+
+- [Beyond the Smoke Test: Knowledge, Tools and Compute](development/journal/2026-12-15-beyond-the-smoke-test.md) records the five-question screen, six completed benchmark comparisons, prompt overhead, networked file qualification, and the tests discontinued or left incomplete.
+
 ## 2026-12-15 — Local model benchmark and file-tool validation
 
 - [From Answers to File Operations](development/journal/2026-12-15-from-answers-to-file-operations.md) summarizes the corrected 72-answer run, both assessments, five preliminary candidates, the Skizzle test and host access checks on the LAB repository.
