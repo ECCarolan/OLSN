@@ -7,3 +7,5 @@ The systems in this project have different hardware, so results need context. A 
 The first comparisons covered Skizzle, Mistral, Granite, DeepSeek, and several newer coding candidates. The small tests found meaningful differences between short-answer correctness, tool calls, speed, and memory use. They also exposed limitations: a model can start and answer ordinary prompts while failing to call tools, and a fast stream of internal reasoning is not a useful completed answer.
 
 Only reviewed, generalized reports belong here. See the [development journal](../../../development/journal/2026-12-05-development-progress.md) for the first summarized results. Do not copy private paths, credentials, service configuration, raw operational logs, or machine security details into public reports.
+
+- [December 15 local model baseline and file-tool validation](../../../development/journal/2026-12-15-from-answers-to-file-operations.md) covers the 24-model benchmark, the independent scoring review, and the next networked LAB test.

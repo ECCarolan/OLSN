@@ -28,3 +28,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Agentic Bliss - ASI Working as instructed](2026-12-14-agentic-bliss.md) — three machines, one album, and an equalizer the owner could tune by ear.
 - [AHAB to me one-more time, baby...](2026-12-14-ahab-one-more-time.md) — a fresh conversation and a second reading exposed a missing operating note.
 - [... still an Ahab-hole](2026-12-14-still-an-ahab-hole.md) — an overdue Agenda edit and the readback that verified it.
+- [From Answers to File Operations](2026-12-15-from-answers-to-file-operations.md) — a 24-model baseline, two scoring approaches, and a verified file-tool test.

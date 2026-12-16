@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-15 — Local model benchmark and file-tool validation
+
+- [From Answers to File Operations](development/journal/2026-12-15-from-answers-to-file-operations.md) summarizes the corrected 72-answer run, both assessments, five preliminary candidates, the Skizzle test and host access checks on the LAB repository.
+
 ## 2026-12-14 — Correction of contributor attribution and apology
 
 Two edits to *The Night Victus Rescued ABS* were incorrectly attributed to Olaf Horstmann on GitHub because OLSN used a commit email address associated with his account. These were OLSN project edits, not submissions from Mr. Horstmann. We sincerely apologize to him for the mistaken attribution. The mistake was ours, and we are correcting it.
