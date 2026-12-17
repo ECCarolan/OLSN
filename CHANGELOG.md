@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-16 — Internet resilience, Qwen4 acquisition and Android file access
+
+- [Our Triple-Fisted Day... A Win-Win at the End](development/journal/2026-12-16-our-triple-fisted-day.md) records the outage and controlled recovery tests, the verified four-file acquisition, secure phone access and remaining verification limits.
+
 ## 2026-12-15 — Knowledge, tools and compute
 
 - [Beyond the Smoke Test: Knowledge, Tools and Compute](development/journal/2026-12-15-beyond-the-smoke-test.md) records the five-question screen, six completed benchmark comparisons, prompt overhead, networked file qualification, and the tests discontinued or left incomplete.
