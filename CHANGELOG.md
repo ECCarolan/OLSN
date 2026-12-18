@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-17 — Metro gateway trial and STig recovery
+
+- [Out Of The Box - BRUTAL. Thank God We Have The STig piGG](development/journal/2026-12-17-out-of-the-box-brutal.md) records the gateway trial, the missing rollback, and the publication delay.
+
 ## 2026-12-16 — Internet resilience, Qwen4 acquisition and Android file access
 
 - [Our Triple-Fisted Day... A Win-Win at the End](development/journal/2026-12-16-our-triple-fisted-day.md) records the outage and controlled recovery tests, the verified four-file acquisition, secure phone access and remaining verification limits.
