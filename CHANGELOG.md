@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-18 — Internet performance and recovery
+
+- [OLSN Internet Performance: December 18, 2026](development/journal/2026-12-18-olsn-internet-performance.md) compares three services and records the completed, failed, and pending tests at the midday cutoff.
+
 ## 2026-12-17 — Metro gateway trial and STig recovery
 
 - [Out Of The Box - BRUTAL. Thank God We Have The STig piGG](development/journal/2026-12-17-out-of-the-box-brutal.md) records the gateway trial, the missing rollback, and the publication delay.

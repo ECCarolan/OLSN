@@ -32,3 +32,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Beyond the Smoke Test: Knowledge, Tools and Compute](2026-12-15-beyond-the-smoke-test.md) — five-question screening, controlled prompt comparison, networked file qualification, and the cost of benchmark runs.
 - [Our Triple-Fisted Day... A Win-Win at the End](2026-12-16-our-triple-fisted-day.md) — Internet resilience, verified Qwen4 acquisition and secure Android file access.
 - [Out Of The Box - BRUTAL. Thank God We Have The STig piGG](2026-12-17-out-of-the-box-brutal.md) — a gateway experiment, independent recovery, and an unnecessary publication approval loop.
+- [OLSN Internet Performance: December 18, 2026](2026-12-18-olsn-internet-performance.md) — three Internet services, shared bandwidth, measured failures, and automatic desktop recovery.
