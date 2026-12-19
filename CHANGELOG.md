@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-19 — Yarblockos mobile workstation
+
+- [Yarblockos on the Block!](development/journal/2026-12-19-yarblockos-on-the-block.md) records the reuse of a secondhand workstation, its commissioning, and the checks still open.
+
 ## 2026-12-18 — Internet performance and recovery
 
 - [OLSN Internet Performance: December 18, 2026](development/journal/2026-12-18-olsn-internet-performance.md) compares three services and records the completed, failed, and pending tests at the midday cutoff.

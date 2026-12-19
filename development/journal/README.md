@@ -33,3 +33,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Our Triple-Fisted Day... A Win-Win at the End](2026-12-16-our-triple-fisted-day.md) — Internet resilience, verified Qwen4 acquisition and secure Android file access.
 - [Out Of The Box - BRUTAL. Thank God We Have The STig piGG](2026-12-17-out-of-the-box-brutal.md) — a gateway experiment, independent recovery, and an unnecessary publication approval loop.
 - [OLSN Internet Performance: December 18, 2026](2026-12-18-olsn-internet-performance.md) — three Internet services, shared bandwidth, measured failures, and automatic desktop recovery.
+- [Yarblockos on the Block!](2026-12-19-yarblockos-on-the-block.md) — a pawnshop workstation, a reused Linux installer, and a new mobile member of OLSN.
