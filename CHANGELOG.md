@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-19 — Distributed workstation maintenance
+
+- [Who Upgrades the Machine That Runs the Agent?](development/journal/2026-12-19-who-upgrades-the-machine-that-runs-the-agent.md) records the owner’s intervention, the handoff to Victus, the ABS upgrade, and independent acceptance.
+
 ## 2026-12-19 — Yarblockos mobile workstation
 
 - [Yarblockos on the Block!](development/journal/2026-12-19-yarblockos-on-the-block.md) records the reuse of a secondhand workstation, its commissioning, and the checks still open.
