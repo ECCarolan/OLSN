@@ -36,3 +36,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Yarblockos on the Block!](2026-12-19-yarblockos-on-the-block.md) — a pawnshop workstation, a reused Linux installer, and a new mobile member of OLSN.
 - [Who Upgrades the Machine That Runs the Agent?](2026-12-19-who-upgrades-the-machine-that-runs-the-agent.md) — a controller correction, a workstation-to-workstation upgrade, and what independent verification established.
 - [When a Test Fails, What Tells the Agent to Think Again?](2026-12-19-when-a-test-fails.md) — an access-point selection mistake, Codex instruction scope, and the case for a diagnostic step before retrying.
+- [One Gateway, Two Paths: What Concurrent Traffic Reveals](2026-12-20-one-gateway-two-paths.md) — central gateway commissioning, individual and concurrent carrier tests, and the paired monitoring campaign.

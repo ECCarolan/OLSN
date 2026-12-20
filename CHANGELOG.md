@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-20 — Central gateway and comparative Internet research
+
+- [One Gateway, Two Paths: What Concurrent Traffic Reveals](development/journal/2026-12-20-one-gateway-two-paths.md) records the central IPv4 gateway, the contrast between individual and shared transfers, and the paired monitoring rollout.
+
 ## 2026-12-19 — Diagnostic behavior after a failed test
 
 - [When a Test Fails, What Tells the Agent to Think Again?](development/journal/2026-12-19-when-a-test-fails.md) documents a repeated test setup mistake, the owner's intervention, and the distinction between loading guidance and enforcing a diagnostic step.
