@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-20 — Knowing when to stop building
+
+- [Knowing When to Stop Building](development/journal/2026-12-20-knowing-when-to-stop-building.md) explains how a direct gateway connection simplified the network and why a projected sixteen-hour compression job was canceled.
+
 ## 2026-12-20 — Central gateway and comparative Internet research
 
 - [One Gateway, Two Paths: What Concurrent Traffic Reveals](development/journal/2026-12-20-one-gateway-two-paths.md) records the central IPv4 gateway, the contrast between individual and shared transfers, and the paired monitoring rollout.

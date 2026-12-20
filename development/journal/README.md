@@ -37,3 +37,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Who Upgrades the Machine That Runs the Agent?](2026-12-19-who-upgrades-the-machine-that-runs-the-agent.md) — a controller correction, a workstation-to-workstation upgrade, and what independent verification established.
 - [When a Test Fails, What Tells the Agent to Think Again?](2026-12-19-when-a-test-fails.md) — an access-point selection mistake, Codex instruction scope, and the case for a diagnostic step before retrying.
 - [One Gateway, Two Paths: What Concurrent Traffic Reveals](2026-12-20-one-gateway-two-paths.md) — central gateway commissioning, individual and concurrent carrier tests, and the paired monitoring campaign.
+- [Knowing When to Stop Building](2026-12-20-knowing-when-to-stop-building.md) — a simpler gateway connection and a backup abandoned after testing its cost.
