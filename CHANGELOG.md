@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-19 — Diagnostic behavior after a failed test
+
+- [When a Test Fails, What Tells the Agent to Think Again?](development/journal/2026-12-19-when-a-test-fails.md) documents a repeated test setup mistake, the owner's intervention, and the distinction between loading guidance and enforcing a diagnostic step.
+
 ## 2026-12-19 — Distributed workstation maintenance
 
 - [Who Upgrades the Machine That Runs the Agent?](development/journal/2026-12-19-who-upgrades-the-machine-that-runs-the-agent.md) records the owner’s intervention, the handoff to Victus, the ABS upgrade, and independent acceptance.

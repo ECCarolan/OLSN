@@ -35,3 +35,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [OLSN Internet Performance: December 18, 2026](2026-12-18-olsn-internet-performance.md) — three Internet services, shared bandwidth, measured failures, and automatic desktop recovery.
 - [Yarblockos on the Block!](2026-12-19-yarblockos-on-the-block.md) — a pawnshop workstation, a reused Linux installer, and a new mobile member of OLSN.
 - [Who Upgrades the Machine That Runs the Agent?](2026-12-19-who-upgrades-the-machine-that-runs-the-agent.md) — a controller correction, a workstation-to-workstation upgrade, and what independent verification established.
+- [When a Test Fails, What Tells the Agent to Think Again?](2026-12-19-when-a-test-fails.md) — an access-point selection mistake, Codex instruction scope, and the case for a diagnostic step before retrying.
