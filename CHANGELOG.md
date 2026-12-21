@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-20 — Gateway automation and owner intervention
+
+- [The Merry-Go-Round: When Automation Creates More Work](development/journal/2026-12-20-the-merry-go-round.md) documents the rollback and stale prompt mistakes, the redundant Windows task, and the verified carrier-neutral selection rules.
+
 ## 2026-12-20 — Knowing when to stop building
 
 - [Knowing When to Stop Building](development/journal/2026-12-20-knowing-when-to-stop-building.md) explains how a direct gateway connection simplified the network and why a projected sixteen-hour compression job was canceled.

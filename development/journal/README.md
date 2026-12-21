@@ -38,3 +38,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [When a Test Fails, What Tells the Agent to Think Again?](2026-12-19-when-a-test-fails.md) — an access-point selection mistake, Codex instruction scope, and the case for a diagnostic step before retrying.
 - [One Gateway, Two Paths: What Concurrent Traffic Reveals](2026-12-20-one-gateway-two-paths.md) — central gateway commissioning, individual and concurrent carrier tests, and the paired monitoring campaign.
 - [Knowing When to Stop Building](2026-12-20-knowing-when-to-stop-building.md) — a simpler gateway connection and a backup abandoned after testing its cost.
+- [The Merry-Go-Round: When Automation Creates More Work](2026-12-20-the-merry-go-round.md) — repeated authentication, redundant Windows automation, and the move to one carrier-neutral gateway policy.
