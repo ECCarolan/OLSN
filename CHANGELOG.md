@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-23 — Server hardware and Mac client acceptance
+
+- [A Stronger Foundation](development/journal/2026-12-23-a-stronger-foundation.md) records the memory upgrade, post-boot service recovery, hardware health findings, and verified Mac storage access.
+
 ## 2026-12-20 — Gateway automation and owner intervention
 
 - [The Merry-Go-Round: When Automation Creates More Work](development/journal/2026-12-20-the-merry-go-round.md) documents the rollback and stale prompt mistakes, the redundant Windows task, and the verified carrier-neutral selection rules.

@@ -39,3 +39,5 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [One Gateway, Two Paths: What Concurrent Traffic Reveals](2026-12-20-one-gateway-two-paths.md) — central gateway commissioning, individual and concurrent carrier tests, and the paired monitoring campaign.
 - [Knowing When to Stop Building](2026-12-20-knowing-when-to-stop-building.md) — a simpler gateway connection and a backup abandoned after testing its cost.
 - [The Merry-Go-Round: When Automation Creates More Work](2026-12-20-the-merry-go-round.md) — repeated authentication, redundant Windows automation, and the move to one carrier-neutral gateway policy.
+
+- [A Stronger Foundation](2026-12-23-a-stronger-foundation.md) — a server memory upgrade, service recovery, hardware health, and encrypted Mac storage access.
