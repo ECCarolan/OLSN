@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-25 — Holiday LAN qualification
+
+- [LANs, EGGS and Plenty of WINE](development/journal/2026-12-25-lans-eggs-and-plenty-of-wine.md) records the multiplayer experiments, diagnostic corrections and human-directed collaboration.
+
 ## 2026-12-23 — Server hardware and Mac client acceptance
 
 - [A Stronger Foundation](development/journal/2026-12-23-a-stronger-foundation.md) records the memory upgrade, post-boot service recovery, hardware health findings, and verified Mac storage access.

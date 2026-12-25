@@ -41,3 +41,5 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [The Merry-Go-Round: When Automation Creates More Work](2026-12-20-the-merry-go-round.md) — repeated authentication, redundant Windows automation, and the move to one carrier-neutral gateway policy.
 
 - [A Stronger Foundation](2026-12-23-a-stronger-foundation.md) — a server memory upgrade, service recovery, hardware health, and encrypted Mac storage access.
+
+- [LANs, EGGS and Plenty of WINE](2026-12-25-lans-eggs-and-plenty-of-wine.md) — a holiday LAN game, ten bidirectional diagnostics, and a wireless client deferred after a controlled trial.
