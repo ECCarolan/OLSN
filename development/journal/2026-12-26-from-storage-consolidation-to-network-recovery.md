@@ -22,7 +22,9 @@ A workstation can see a healthy wired link while its gateway has lost Internet a
 
 An early deployment misread a field emitted by the installed routing tool. Rollback restored the working state. Applying the corrected rule twice checked that a second run would recognize an existing rule. For congestion we confined the pilot to one bulk workload. A successful transfer and a controlled selection test tell us the mechanism works under those conditions. Measuring a general performance gain would take different evidence.
 
-On Windows we implemented automation before its separate approval stage and made the design more complex than the job required. The desktop now prefers wireless and has a recovery task installed. Its scheduled execution and a failover still await acceptance. The successful folder-mirror test establishes neither result.
+AHAB prematurely developed an unsuitable Windows implementation. No unauthorized Windows installation occurred. The project owner, GE, subsequently executed the corrected recovery task. The desktop prefers wireless. Scheduled execution and automatic failover still await verification. The desktop folder-mirror task passed its own check.
+
+GE reported that AHAB was running GPT-6.2 Sol High. Dissatisfied with the implementation process, GE said he intended to move AHAB to a more powerful model.
 
 ## What we could restore on commissioning day
 
