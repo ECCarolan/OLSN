@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-26 — Four Empires concludes
+
+[Four Empires](development/journal/2026-12-26-four-empires.md) records the Round 200 result, the corrected attribution for Greece and the limits of the comparison.
+
 ## 2026-12-25 — Holiday LAN qualification
 
 - [LANs, EGGS and Plenty of WINE](development/journal/2026-12-25-lans-eggs-and-plenty-of-wine.md) records the multiplayer experiments, diagnostic corrections and human-directed collaboration.

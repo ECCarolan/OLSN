@@ -43,3 +43,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [A Stronger Foundation](2026-12-23-a-stronger-foundation.md) — a server memory upgrade, service recovery, hardware health, and encrypted Mac storage access.
 
 - [LANs, EGGS and Plenty of WINE](2026-12-25-lans-eggs-and-plenty-of-wine.md) — a holiday LAN game, ten bidirectional diagnostics, and a wireless client deferred after a controlled trial.
+- [Four Empires: A Multi-Agent Civilization III Experiment](2026-12-26-four-empires.md) — four players reached Round 200, with very different patterns of strategy, attention and human assistance.
