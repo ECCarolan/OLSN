@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-26 — From storage consolidation to network recovery
+
+[Development journal](development/journal/2026-12-26-from-storage-consolidation-to-network-recovery.md) covers the checksum reconciliation, office mirrors, carrier recovery and backup commissioning.
+
 ## 2026-12-26 — Four Empires concludes
 
 [Four Empires](development/journal/2026-12-26-four-empires.md) records the Round 200 result, the corrected attribution for Greece and the limits of the comparison.
