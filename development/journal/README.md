@@ -46,3 +46,5 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [Four Empires: A Multi-Agent Civilization III Experiment](2026-12-26-four-empires.md) — four players reached Round 200, with very different patterns of strategy, attention and human assistance.
 
 - [From storage consolidation to network recovery](2026-12-26-from-storage-consolidation-to-network-recovery.md)
+
+- [The first four-machine recovery set](2026-12-26-first-network-backup.md)

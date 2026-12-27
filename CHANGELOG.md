@@ -1,5 +1,9 @@
 # Development record
 
+## 2026-12-26 — First four-machine backup accepted
+
+[The first four-machine recovery set](development/journal/2026-12-26-first-network-backup.md) records restore and retention acceptance and the proposed off-site copy.
+
 ## 2026-12-26 — From storage consolidation to network recovery
 
 [Development journal](development/journal/2026-12-26-from-storage-consolidation-to-network-recovery.md) covers the checksum reconciliation, office mirrors, carrier recovery and backup commissioning.
