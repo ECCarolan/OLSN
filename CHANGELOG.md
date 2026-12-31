@@ -1,5 +1,10 @@
 # Development record
 
+## 2026-12-31 — State of the network
+
+[Year-end journal](development/journal/2026-12-31-state-of-the-network.md) covers recovery, networking, local model research and the verified archive cleanup.
+
+
 ## 2026-12-26 — First four-machine backup accepted
 
 [The first four-machine recovery set](development/journal/2026-12-26-first-network-backup.md) records restore and retention acceptance and the proposed off-site copy.

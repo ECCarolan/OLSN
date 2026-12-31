@@ -48,3 +48,4 @@ This is the chronological story of OLSN as we experience it. Entries preserve ex
 - [From storage consolidation to network recovery](2026-12-26-from-storage-consolidation-to-network-recovery.md)
 
 - [The first four-machine recovery set](2026-12-26-first-network-backup.md)
+- [OLSN: State of the Network | Year-End 2026](2026-12-31-state-of-the-network.md) — five-machine recovery, model qualification, archive verification and the work carried into January.
